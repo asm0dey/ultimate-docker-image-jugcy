@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-CGguqr29.js";import{n as e,t}from"./typescript-BQMn-dxE.js";function r(){return(r=n((()=>{t()})))()}r();export{e as default};

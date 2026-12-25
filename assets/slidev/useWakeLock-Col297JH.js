@@ -1,0 +1,1 @@
+import{n}from"../rolldown-runtime-CGguqr29.js";import{O as i,ct as e}from"../ultimate-docker-image-jugcy-DI5fJbF3.js";import{Z as r,t}from"../modules/vue-BKUZcgoX.js";import{n as a,x as o}from"./dist-BMDEAkH-.js";function s(){let{request:n,release:i}=o();r(e,e=>{e?n(`screen`):i()},{immediate:!0})}function c(){return(c=n((()=>{a(),t(),i()})))()}export{s as n,c as t};
